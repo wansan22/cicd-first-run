@@ -5,3 +5,4 @@
 FAIL: test_stylesheet_exists (test_site.SiteTests.test_stylesheet_exists) (href='missing.css')
 
 Build site и Save site artifact. до них даже не дошло 0s 
+В другом коммите измените Аудитория: 301 на Аудитория: 302. выполнится
